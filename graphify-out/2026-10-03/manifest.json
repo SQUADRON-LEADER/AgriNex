@@ -1,0 +1,212 @@
+{
+  "CROP PREDICT/frontend/public/%PUBLIC_URL%/manifest.json": {
+    "mtime": 1745346527.7662773,
+    "seen": 1787761327.7301416,
+    "ast_hash": "a7bb74ae630c30f54b4f85139b555aca",
+    "semantic_hash": ""
+  },
+  "CROP PREDICT/frontend/src/App.js": {
+    "mtime": 1745330495.4132779,
+    "seen": 1787761327.7301433,
+    "ast_hash": "7469e3a51521e415434249cc8e42d2ca",
+    "semantic_hash": ""
+  },
+  "CROP PREDICT/frontend/src/App.test.js": {
+    "mtime": 1745330495.4147093,
+    "seen": 1787761327.7301447,
+    "ast_hash": "83ca979af0e840672a4aa673b0c7be01",
+    "semantic_hash": ""
+  },
+  "CROP PREDICT/frontend/src/home.js": {
+    "mtime": 1745349291.4076757,
+    "seen": 1787761327.7301457,
+    "ast_hash": "e37ddbac53f15e7d2730a4f74493ef87",
+    "semantic_hash": ""
+  },
+  "CROP PREDICT/frontend/src/index.js": {
+    "mtime": 1745348984.4441092,
+    "seen": 1787761327.7301471,
+    "ast_hash": "af500fa21bacafb9ed5ea9cdf02348ca",
+    "semantic_hash": ""
+  },
+  "CROP PREDICT/frontend/src/reportWebVitals.js": {
+    "mtime": 1745330495.4276104,
+    "seen": 1787761327.7301478,
+    "ast_hash": "b528fd380de9b503eb5c84973639cca4",
+    "semantic_hash": ""
+  },
+  "CROP-RECOMMENDATION/webapp.py": {
+    "mtime": 1787510648.8309343,
+    "seen": 1787761327.730149,
+    "ast_hash": "386e7340cb901caab3f24eb04f308c05",
+    "semantic_hash": ""
+  },
+  "PLANT-DISEASE-IDENTIFICATION/main.py": {
+    "mtime": 1787545564.982574,
+    "seen": 1787761327.7301502,
+    "ast_hash": "bdfdc1bb22762e7ba5f5af015f681e89",
+    "semantic_hash": ""
+  },
+  "PLANT-DISEASE-IDENTIFICATION/settings.json": {
+    "mtime": 1745649983.6954217,
+    "seen": 1787761327.7301512,
+    "ast_hash": "e8d0badf74c2b57a4d9a28f201c12cc4",
+    "semantic_hash": ""
+  },
+  "PLANT-DISEASE-IDENTIFICATION/training_hist.json": {
+    "mtime": 1745649985.6805522,
+    "seen": 1787761327.7301521,
+    "ast_hash": "76e76274d4418d8c5d3d552723d3ff1d",
+    "semantic_hash": ""
+  },
+  "fertilizer_prediction/fertilizer_prediction/fert.py": {
+    "mtime": 1787510932.7773051,
+    "seen": 1787761327.7301533,
+    "ast_hash": "0abace6f57b49d3ab5f2d6af91b4feb2",
+    "semantic_hash": ""
+  },
+  ".agents/rules/graphify.md": {
+    "mtime": 1786379893.6830857,
+    "seen": 1787761327.730156,
+    "ast_hash": "a0e4d192b9e2e17256124dbfc8e24e6a",
+    "semantic_hash": ""
+  },
+  ".agents/workflows/graphify.md": {
+    "mtime": 1786379893.684086,
+    "seen": 1787761327.7301571,
+    "ast_hash": "637776aa6f7496d069afe7520c845c8a",
+    "semantic_hash": ""
+  },
+  "CROP PREDICT/frontend/public/index.html": {
+    "mtime": 1745349314.5579817,
+    "seen": 1787761327.730165,
+    "ast_hash": "ca22e667776c2a2969f972424578fc93",
+    "semantic_hash": ""
+  },
+  "CROP-RECOMMENDATION/fgd.html": {
+    "mtime": 1745914001.6283872,
+    "seen": 1787761327.7301657,
+    "ast_hash": "42d58c3725242f860932f8cce822123a",
+    "semantic_hash": ""
+  },
+  "CROP-RECOMMENDATION/requirements.txt": {
+    "mtime": 1745649983.6335547,
+    "seen": 1787761327.7301664,
+    "ast_hash": "0f737e06654f588be868d54fcd13e55c",
+    "semantic_hash": ""
+  },
+  "Datasets/README.md": {
+    "mtime": 1745649983.6417272,
+    "seen": 1787761327.7301676,
+    "ast_hash": "3d4809acebef82df8bbb4538a833f69b",
+    "semantic_hash": ""
+  },
+  "PLANT-DISEASE-IDENTIFICATION/requirements.txt": {
+    "mtime": 1786678894.1354492,
+    "seen": 1787761327.7301683,
+    "ast_hash": "bfd53f9e6c53e37596f33a8f0a14a1cb",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1787761288.81065,
+    "seen": 1787761327.730169,
+    "ast_hash": "f32e09e3b6b11fb9577762d75e21fd68",
+    "semantic_hash": ""
+  },
+  "AgriSens-web-app/script.js": {
+    "mtime": 1787249760.167507,
+    "seen": 1787761327.7301388,
+    "ast_hash": "74f81f25513e0d4ff512921a89adc12f",
+    "semantic_hash": ""
+  },
+  "fertilizer_prediction/fertilizer_prediction/train_fertilizer_model.py": {
+    "mtime": 1786516993.3593035,
+    "seen": 1787761327.730154,
+    "ast_hash": "2746204b5a4c33c20527b816906b8a8c",
+    "semantic_hash": ""
+  },
+  "fertilizer_prediction/fertilizer_prediction/train_model.py": {
+    "mtime": 1786516833.3929186,
+    "seen": 1787761327.730155,
+    "ast_hash": "0212e2b7b3f034adb214d2d6a6af3a70",
+    "semantic_hash": ""
+  },
+  "AgriSens-web-app/crop-prediction.html": {
+    "mtime": 1787249734.1016352,
+    "seen": 1787761327.730159,
+    "ast_hash": "53b21bd59c6cc7a58fd879996c4329eb",
+    "semantic_hash": ""
+  },
+  "AgriSens-web-app/dashboard.html": {
+    "mtime": 1787249636.4508715,
+    "seen": 1787761327.7301598,
+    "ast_hash": "de29795de1071bcf3b670a4b387cad1d",
+    "semantic_hash": ""
+  },
+  "AgriSens-web-app/disease-detection.html": {
+    "mtime": 1787249752.1671891,
+    "seen": 1787761327.730161,
+    "ast_hash": "a4510865b1b04e162f86eb0b6719e1c1",
+    "semantic_hash": ""
+  },
+  "AgriSens-web-app/farmer-hub.html": {
+    "mtime": 1787074441.1210594,
+    "seen": 1787761327.7301617,
+    "ast_hash": "606632a3fdfb7a69421025fe881531aa",
+    "semantic_hash": ""
+  },
+  "AgriSens-web-app/fertilizer.html": {
+    "mtime": 1787249742.390957,
+    "seen": 1787761327.7301624,
+    "ast_hash": "9f23af0d3af2ef8bc355169ca57d0b3c",
+    "semantic_hash": ""
+  },
+  "AgriSens-web-app/index.html": {
+    "mtime": 1787546876.1264813,
+    "seen": 1787761327.730163,
+    "ast_hash": "4a47d537420a0c99b8269efc307829f0",
+    "semantic_hash": ""
+  },
+  "AgriSens-web-app/mandi-schemes.html": {
+    "mtime": 1787074379.8894744,
+    "seen": 1787761327.7301643,
+    "ast_hash": "4eb030dc6be927f5c28094456a30acd9",
+    "semantic_hash": ""
+  },
+  "fertilizer_prediction/fertilizer_prediction/requirements.txt": {
+    "mtime": 1786682068.1592052,
+    "seen": 1787761327.73017,
+    "ast_hash": "a6ad09a008c7bcf43f1d36929d2ec3b0",
+    "semantic_hash": ""
+  },
+  "PLANT-DISEASE-IDENTIFICATION/Diseases.png": {
+    "mtime": 1745649983.6586857,
+    "seen": 1787761327.730171,
+    "ast_hash": "845189da29e6ee340bd5fad63aaa3638",
+    "semantic_hash": ""
+  },
+  "AgriSens-web-app/manifest.json": {
+    "mtime": 1787249850.5047154,
+    "seen": 1787761327.7301335,
+    "ast_hash": "063c938bc82025d05959fc3a474edced",
+    "semantic_hash": ""
+  },
+  "AgriSens-web-app/AGRINEX_ARCHITECTURE.md": {
+    "mtime": 1787249838.9141414,
+    "seen": 1787761327.7301579,
+    "ast_hash": "4106997bb38d3acb70f3ab3ae0cfd23f",
+    "semantic_hash": ""
+  },
+  "AgriSens-web-app/bg.mp4": {
+    "mtime": 1787546723.6188364,
+    "seen": 1787761327.7301717,
+    "ast_hash": "c93d2e11c757af9d2758cd97c0255c0f",
+    "semantic_hash": ""
+  },
+  "bg.mp4": {
+    "mtime": 1787546197.3061314,
+    "seen": 1787761327.7301724,
+    "ast_hash": "c93d2e11c757af9d2758cd97c0255c0f",
+    "semantic_hash": ""
+  }
+}
