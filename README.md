@@ -76,6 +76,28 @@ graph TD
     end
 ```
 
+### 🔄 End-to-End Inference Sequence
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor Farmer
+    participant UI as AgriSens Web Portal
+    participant ML as Streamlit ML Microservice
+    participant Model as Pre-trained Model (.pkl / .keras)
+    participant Advisory as Remedy & Knowledge Engine
+
+    Farmer->>UI: Input Soil NPK / Upload Leaf Image
+    UI->>ML: Forward Payload via Embedded Frame / API
+    ML->>ML: Validate & Normalize Features (StandardScaler / Resize 224x224)
+    ML->>Model: Run Inference (Random Forest / CNN)
+    Model-->>ML: Return Class Probabilities & Confidence Score
+    ML->>Advisory: Fetch Agronomic Remedies & Dosage Guidelines
+    Advisory-->>ML: Return Localized Actionable Plan
+    ML-->>UI: Render Interactive Prediction & Charts
+    UI-->>Farmer: Display Recommendation + Downloadable Report
+```
+
 ## ✨ Features & Capabilities
 
 - **Embedded Streamlit ML Apps**: Real-time interactive model predictions seamlessly embedded inside responsive web interfaces (`crop-prediction.html`, `fertilizer.html`, `disease-detection.html`).
