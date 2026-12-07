@@ -499,6 +499,28 @@ For issues, questions, or suggestions:
 2. Check existing documentation
 3. Review dataset README files for data-specific questions
 
+## ❓ Frequently Asked Questions (FAQ)
+
+<details>
+<summary><b>1. Can I run AgriNex offline without an internet connection?</b></summary>
+Yes! Once the Python dependencies and pre-trained model weights (<code>.pkl</code>, <code>.keras</code>) are downloaded locally, all three ML services and the AgriSens web portal run completely offline on <code>localhost</code>.
+</details>
+
+<details>
+<summary><b>2. What image format works best for Plant Disease Identification?</b></summary>
+Clear, well-lit <code>.jpg</code> or <code>.png</code> close-ups of a single affected leaf against a neutral background yield the highest confidence scores.
+</details>
+
+<details>
+<summary><b>3. How do I obtain my soil's N, P, K, and pH values?</b></summary>
+Farmers can use a Soil Health Card from their nearest Krishi Vigyan Kendra (KVK) or a portable digital NPK soil probe.
+</details>
+
+<details>
+<summary><b>4. Can I retrain the models on my own regional crop dataset?</b></summary>
+Yes. Each module includes training notebooks/scripts where you can swap in your regional CSV or image directory and re-export the model artifacts.
+</details>
+
 ## 🌱 Future Enhancements & Strategic Roadmap
 
 - [x] **Multi-modal Web Dashboard Integration**: Unified interface for crop recommendation, disease detection, and fertilizer calculation.
