@@ -475,6 +475,12 @@ streamlit run app.py --server.port 8503
 pip install --upgrade -r requirements.txt
 ```
 
+### `scikit-learn` Pickle Version Mismatch
+If you encounter `InconsistentVersionWarning` when loading `.pkl` models, re-export the model using the active environment's `joblib` or `pickle` version, or pin `scikit-learn` to the training version.
+
+### TensorFlow `CUDA` / GPU Not Detected
+On CPU-only machines, TensorFlow logs benign `Could not load dynamic library 'cudart64...'` warnings. Inference automatically falls back to CPU with no action required.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
