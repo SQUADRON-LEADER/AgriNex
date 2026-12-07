@@ -423,6 +423,13 @@ The unified frontend (`AgriSens-web-app/`) acts as the command center for farmer
 | **Browsers** | Chrome 90+, Firefox 88+ | Latest Edge / Chrome / Safari | Needed for PWA & Streamlit WebSockets |
 | **OS** | Windows 10, macOS 12, Ubuntu 20.04 | Linux / Windows 11 | Cross-platform Python support |
 
+## 🔐 Configuration & Security Best Practices
+
+When running AgriNex locally or in production, follow these configuration guidelines:
+- **Streamlit Secrets**: Store API keys (e.g., OpenWeatherMap or Mandi data keys) in `.streamlit/secrets.toml` — never hardcode credentials in source files.
+- **CORS & XSRF Protection**: When embedding Streamlit apps inside `AgriSens-web-app` iframes, configure `--server.enableCORS=false` only behind trusted reverse proxies.
+- **Input Sanitization**: Uploaded leaf images are validated by MIME type (`image/jpeg`, `image/png`) and bounded in file size before tensor conversion.
+
 ## 🐛 Troubleshooting
 
 ### Model Loading Issues
