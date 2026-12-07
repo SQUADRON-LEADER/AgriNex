@@ -381,6 +381,15 @@ The Crop Recommendation Engine uses an ensemble **Random Forest Classifier** tra
 
 - **Why Random Forest?** Non-linear decision boundaries across soil pH and rainfall thresholds, strong resistance to overfitting via bagging, and native feature-importance interpretability.
 
+### 2. Plant Disease Identification (`PLANT-DISEASE-IDENTIFICATION`)
+Powered by a **TensorFlow/Keras Convolutional Neural Network (CNN)** trained on the PlantVillage dataset (~87,000 RGB leaf images), this module classifies **38 distinct plant-disease pairs** across **14 crop species** (Apple, Blueberry, Cherry, Corn, Grape, Orange, Peach, Bell Pepper, Potato, Raspberry, Soybean, Squash, Strawberry, and Tomato).
+
+- **Image Preprocessing Pipeline**:
+  1. **Resize**: Input images are standardized to `128×128` / `224×224` RGB tensors.
+  2. **Normalization**: Pixel intensities scaled to `[0, 1]` for stable gradient flow.
+  3. **Augmentation (Training)**: Random horizontal/vertical flips, rotation (`±20°`), and zoom jitter to generalize across field lighting conditions.
+- **Remedy Knowledge Base (`disease_remedies.py`)**: Every positive diagnosis maps to curated **organic & chemical treatment protocols**, **preventive cultural practices**, and **severity indicators**.
+
 ## 🐛 Troubleshooting
 
 ### Model Loading Issues
