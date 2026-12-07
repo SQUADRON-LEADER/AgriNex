@@ -449,6 +449,16 @@ EXPOSE 8501
 CMD ["streamlit", "run", "webapp.py", "--server.port=8501", "--server.address=0.0.0.0"]
 ```
 
+## 🧪 Testing & Quality Assurance
+
+Before submitting a pull request or deploying to production, verify each module:
+- **Model Sanity Checks**:
+  - Run `python` inference smoke tests on known NPK vectors (e.g., `N=90, P=42, K=43, temp=20.8, humidity=82, pH=6.5, rainfall=202` → expected `rice`).
+  - Verify `disease_remedies.py` returns non-empty treatment dictionaries for all 38 class labels.
+- **Frontend & PWA Verification**:
+  - Serve `AgriSens-web-app/` via a local HTTP server (`python -m http.server 8080`) and inspect browser console for zero 404s or CORS errors.
+  - Validate `manifest.json` using Chrome DevTools → **Application → Manifest**.
+
 ## 🐛 Troubleshooting
 
 ### Model Loading Issues
