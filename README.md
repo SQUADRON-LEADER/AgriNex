@@ -430,6 +430,25 @@ When running AgriNex locally or in production, follow these configuration guidel
 - **CORS & XSRF Protection**: When embedding Streamlit apps inside `AgriSens-web-app` iframes, configure `--server.enableCORS=false` only behind trusted reverse proxies.
 - **Input Sanitization**: Uploaded leaf images are validated by MIME type (`image/jpeg`, `image/png`) and bounded in file size before tensor conversion.
 
+## 🐳 Docker & Cloud Deployment Guide
+
+### Deploying on Streamlit Community Cloud
+1. Fork or push this repository to GitHub.
+2. Navigate to [share.streamlit.io](https://share.streamlit.io/) and select the target branch (`main`).
+3. Point the **Main file path** to the desired microservice (e.g., `CROP-RECOMMENDATION/webapp.py` or `PLANT-DISEASE-IDENTIFICATION/main.py`).
+4. Ensure `requirements.txt` in that directory lists exact compatible versions.
+
+### Containerized Deployment (Docker)
+```dockerfile
+FROM python:3.10-slim
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY . .
+EXPOSE 8501
+CMD ["streamlit", "run", "webapp.py", "--server.port=8501", "--server.address=0.0.0.0"]
+```
+
 ## 🐛 Troubleshooting
 
 ### Model Loading Issues
