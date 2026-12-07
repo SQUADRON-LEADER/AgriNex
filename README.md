@@ -413,6 +413,16 @@ The unified frontend (`AgriSens-web-app/`) acts as the command center for farmer
 > [!NOTE]
 > Latencies measured on standard CPU instances (Streamlit Cloud). GPU acceleration reduces CNN inference to `< 25 ms` per image.
 
+## 💻 Compatibility & System Requirements
+
+| Component | Minimum Requirement | Recommended | Notes |
+| :--- | :--- | :--- | :--- |
+| **Python** | `3.8+` | `3.10` or `3.11` | Required for TensorFlow 2.x & scikit-learn |
+| **RAM** | `4 GB` | `8 GB+` | CNN model weights require ~1.5 GB in memory |
+| **Storage** | `2 GB` free | `5 GB+` | Includes datasets & `.keras` / `.h5` weights |
+| **Browsers** | Chrome 90+, Firefox 88+ | Latest Edge / Chrome / Safari | Needed for PWA & Streamlit WebSockets |
+| **OS** | Windows 10, macOS 12, Ubuntu 20.04 | Linux / Windows 11 | Cross-platform Python support |
+
 ## 🐛 Troubleshooting
 
 ### Model Loading Issues
