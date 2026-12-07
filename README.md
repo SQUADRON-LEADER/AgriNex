@@ -15,6 +15,16 @@
 
 AgriNex combines cutting-edge AI/ML technologies with user-friendly web interfaces to help farmers make data-driven decisions about crop selection, disease management, and fertilizer optimization. The platform integrates multiple machine learning models trained on agricultural datasets to provide accurate and actionable insights.
 
+## 🌍 Problem Statement & Agricultural Impact
+
+Modern agriculture faces unprecedented challenges: unpredictable climate patterns, soil nutrient depletion, invasive crop diseases, and volatile market prices. Smallholder farmers—who produce over 70% of the world's food—often lack access to timely agronomic expertise, laboratory soil testing, or early-stage plant pathology diagnostics.
+
+**AgriNex bridges this gap by:**
+- **Eliminating Guesswork in Crop Selection**: Matching local soil chemistry (N, P, K, pH) and microclimate telemetry (temperature, humidity, rainfall) to optimal crop varieties.
+- **Preventing Yield Loss from Plant Diseases**: Providing instant, smartphone-accessible computer vision diagnostics for 38+ leaf pathologies before outbreaks spread across entire fields.
+- **Reducing Chemical Over-Application**: Calculating precise fertilizer dosages to prevent soil acidification, groundwater contamination, and unnecessary input costs.
+- **Democratizing Market & Subsidy Access**: Surfacing live APMC Mandi wholesale prices and government welfare schemes (PM-KISAN, KCC) in a unified, multilingual-ready interface.
+
 ## 📌 Table of Contents
 
 - [Overview](#-overview)
