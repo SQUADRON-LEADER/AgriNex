@@ -531,6 +531,12 @@ Yes. Each module includes training notebooks/scripts where you can swap in your 
 - [ ] **Regional Language Localization**: Support for Hindi, Marathi, Punjabi, Tamil, Telugu, and Kannada.
 - [ ] **IoT Sensor Grid Integration**: Direct Bluetooth / LoRaWAN telemetry ingestion from soil NPK hardware probes.
 
+## 🙏 Acknowledgments & References
+
+- **PlantVillage Dataset**: Open-access leaf pathology dataset powering the 38-class CNN classifier.
+- **Open-Source ML Ecosystem**: Built with `scikit-learn`, `TensorFlow`, `Keras`, `Streamlit`, and `OpenCV`.
+- **Agricultural Extension Frameworks**: Inspired by Krishi Vigyan Kendra (KVK) advisories and Soil Health Card standards.
+
 ---
 
 <p align="center">
