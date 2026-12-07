@@ -396,6 +396,12 @@ Over-fertilization degrades soil microbiomes and inflates farming costs. The Fer
 - **Soil Types**: `Sandy`, `Loamy`, `Black`, `Red`, and `Clayey`.
 - **Actionable Output**: Recommends both the chemical/organic fertilizer grade and the **nutrient deficit delta** so farmers apply only what the crop's growth stage demands.
 
+### 4. AgriSens Web Portal & AI Kisan Chatbot (`AgriSens-web-app`)
+The unified frontend (`AgriSens-web-app/`) acts as the command center for farmers and extension workers:
+- **Seamless Microservice Embedding**: Dedicated pages (`crop-prediction.html`, `fertilizer.html`, `disease-detection.html`) embed the live Streamlit inference apps with responsive layout wrappers.
+- **AI Kisan Chatbot**: A floating, context-aware conversational assistant capable of answering queries on seasonal sowing calendars, pest outbreaks, APMC Mandi rates, and government subsidies (PM-KISAN, Kisan Credit Card).
+- **PWA-Ready Manifest**: Includes `manifest.json` for installable mobile-web experiences in low-connectivity rural environments.
+
 ## 🐛 Troubleshooting
 
 ### Model Loading Issues
