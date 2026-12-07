@@ -363,6 +363,24 @@ See individual `requirements.txt` files in each module directory for specific de
 - Web frameworks: Streamlit, Flask
 - Image processing: OpenCV, Pillow
 
+## 🔬 Deep-Dive: Core AI & ML Modules
+
+### 1. Crop Recommendation Engine (`CROP-RECOMMENDATION`)
+The Crop Recommendation Engine uses an ensemble **Random Forest Classifier** trained on 2,200+ agronomic samples spanning 22 distinct crop classes (including Rice, Maize, Chickpea, Kidney Beans, Pigeon Peas, Moth Beans, Mung Bean, Black Gram, Lentil, Pomegranate, Banana, Mango, Grapes, Watermelon, Muskmelon, Apple, Orange, Papaya, Coconut, Cotton, Jute, and Coffee).
+
+- **Input Feature Vector (7 Dimensions)**:
+  | Feature | Unit | Typical Range | Agronomic Role |
+  | :--- | :--- | :--- | :--- |
+  | **Nitrogen (N)** | kg/ha | `0 – 140` | Vegetative & leafy growth |
+  | **Phosphorus (P)** | kg/ha | `5 – 145` | Root development & flowering |
+  | **Potassium (K)** | kg/ha | `5 – 205` | Disease resistance & water regulation |
+  | **Temperature** | °C | `8.8 – 43.7` | Metabolic & germination rate |
+  | **Relative Humidity** | % | `14.3 – 99.9` | Transpiration & fungal risk |
+  | **Soil pH** | pH | `3.5 – 9.9` | Nutrient bioavailability |
+  | **Annual Rainfall** | mm | `20.2 – 298.6` | Moisture & irrigation baseline |
+
+- **Why Random Forest?** Non-linear decision boundaries across soil pH and rainfall thresholds, strong resistance to overfitting via bagging, and native feature-importance interpretability.
+
 ## 🐛 Troubleshooting
 
 ### Model Loading Issues
