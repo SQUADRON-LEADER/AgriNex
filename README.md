@@ -390,6 +390,12 @@ Powered by a **TensorFlow/Keras Convolutional Neural Network (CNN)** trained on 
   3. **Augmentation (Training)**: Random horizontal/vertical flips, rotation (`±20°`), and zoom jitter to generalize across field lighting conditions.
 - **Remedy Knowledge Base (`disease_remedies.py`)**: Every positive diagnosis maps to curated **organic & chemical treatment protocols**, **preventive cultural practices**, and **severity indicators**.
 
+### 3. Fertilizer Optimization & Soil Nutrient Advisor (`fertilizer_prediction`)
+Over-fertilization degrades soil microbiomes and inflates farming costs. The Fertilizer Prediction module evaluates **8 environmental & soil parameters** (Temperature, Humidity, Moisture, Soil Type, Crop Type, Nitrogen, Potassium, Phosphorus) to recommend the exact fertilizer formulation:
+- **Supported Formulations**: `Urea`, `DAP (Diammonium Phosphate)`, `14-35-14`, `28-28`, `17-17-17`, `20-20`, and `10-26-26`.
+- **Soil Types**: `Sandy`, `Loamy`, `Black`, `Red`, and `Clayey`.
+- **Actionable Output**: Recommends both the chemical/organic fertilizer grade and the **nutrient deficit delta** so farmers apply only what the crop's growth stage demands.
+
 ## 🐛 Troubleshooting
 
 ### Model Loading Issues
